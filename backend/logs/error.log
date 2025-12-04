@@ -1,0 +1,4 @@
+[2025-12-04 16:35:48] [31merror[39m: DB connection failed: ReferenceError: PORT is not defined
+[2025-12-04 16:36:50] [31merror[39m: DB connection failed: ReferenceError: PORT is not defined
+[2025-12-04 17:07:18] [31merror[39m: DB connection failed: ReferenceError: POR is not defined
+[2025-12-04 17:08:14] [31merror[39m: Error in server PORT ReferenceError: POR is not defined
