@@ -18,6 +18,7 @@
     "dotenv": "^17.2.3",
     "e-commerce-expo": "file:..",
     "express": "^5.2.1",
+    "inngest": "^3.46.0",
     "nodemon": "^3.1.11",
     "winston": "^3.18.3"
   }
